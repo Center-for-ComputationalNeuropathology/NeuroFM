@@ -1,1 +1,5 @@
-
+Patient ID,Sample ID,target,slide_path,slide,tensor_root,tensor_name,mccv1
+TOY-0001,TOY-0001-01,0,slides/TOY-0001-01-DX1.svs,TOY-0001-01-DX1.svs,embeddings,TOY-0001-01-DX1.svs.pth,train
+TOY-0002,TOY-0002-01,1,slides/TOY-0002-01-DX1.svs,TOY-0002-01-DX1.svs,embeddings,TOY-0002-01-DX1.svs.pth,train
+TOY-0003,TOY-0003-01,0,slides/TOY-0003-01-DX1.svs,TOY-0003-01-DX1.svs,embeddings,TOY-0003-01-DX1.svs.pth,val
+TOY-0004,TOY-0004-01,1,slides/TOY-0004-01-DX1.svs,TOY-0004-01-DX1.svs,embeddings,TOY-0004-01-DX1.svs.pth,val
